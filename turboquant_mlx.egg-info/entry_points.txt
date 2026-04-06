@@ -1,0 +1,2 @@
+[console_scripts]
+tqkv = turboquant_mlx.cli:app
